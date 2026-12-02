@@ -2069,8 +2069,23 @@
       "first_seen": "2026-12-01",
       "journal_title": "Foreign Affairs",
       "title": "Why Saudi Arabia Can’t Defend Itself"
+    },
+    "cb51b62dff0b95014686202c": {
+      "first_seen": "2026-12-03",
+      "journal_title": "Foreign Affairs",
+      "title": "How the Cartels Are Infiltrating Africa"
+    },
+    "30d96aecb9f0fc3fe7dce0fb": {
+      "first_seen": "2026-12-03",
+      "journal_title": "Foreign Affairs",
+      "title": "Europe’s Path to Peace With Russia"
+    },
+    "e38ed2c90381fbc0b8723c21": {
+      "first_seen": "2026-12-03",
+      "journal_title": "Foreign Affairs",
+      "title": "After American Primacy"
     }
   },
   "initialized_at": "2026-05-30T04:05:03.906685+00:00",
-  "last_run": "2026-12-01T15:24:01.058181+00:00"
+  "last_run": "2026-12-02T21:06:38.859203+00:00"
 }
