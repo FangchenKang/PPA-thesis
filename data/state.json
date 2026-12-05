@@ -2089,8 +2089,28 @@
       "first_seen": "2026-12-04",
       "journal_title": "Foreign Affairs",
       "title": "How to Slow the AI Race"
+    },
+    "df43436df341ad766e9eacc9": {
+      "first_seen": "2026-12-05",
+      "journal_title": "Policy Sciences",
+      "title": "When rules become barriers: administrative burden before participation begins"
+    },
+    "7f692cad9c91c17fc50e61d5": {
+      "first_seen": "2026-12-05",
+      "journal_title": "Political Behavior",
+      "title": "Why are Ideologues Perceived as More Electable?"
+    },
+    "86b74545dfef40cc510e3c95": {
+      "first_seen": "2026-12-05",
+      "journal_title": "Foreign Affairs",
+      "title": "It’s Time to Recognize Palestine"
+    },
+    "b66e7dc741a1d936cb17b53e": {
+      "first_seen": "2026-12-05",
+      "journal_title": "Foreign Affairs",
+      "title": "Southeast Asia Is Stuck in the G-2"
     }
   },
   "initialized_at": "2026-05-30T04:05:03.906685+00:00",
-  "last_run": "2026-12-04T00:45:55.032240+00:00"
+  "last_run": "2026-12-05T07:07:14.163315+00:00"
 }
