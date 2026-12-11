@@ -2199,8 +2199,28 @@
       "first_seen": "2026-12-10",
       "journal_title": "Comparative European Politics",
       "title": "Illiberalism, peripheralization and class formation: At the East and South of the European Union"
+    },
+    "9c77bb64d247e9058aaee779": {
+      "first_seen": "2026-12-11",
+      "journal_title": "Policy Sciences",
+      "title": "Transforming literature into causal system maps: a policy analysis pipeline for decarbonizing the power sector"
+    },
+    "c329581dda48bf63b3cb8b3f": {
+      "first_seen": "2026-12-11",
+      "journal_title": "Foreign Affairs",
+      "title": "How Ukraine Gained the Advantage"
+    },
+    "5f3a40a22f3c363f482376c3": {
+      "first_seen": "2026-12-11",
+      "journal_title": "Foreign Affairs",
+      "title": "Israel’s New Foreign Policy Should Start in Syria"
+    },
+    "7b07082ffa3af2f552360048": {
+      "first_seen": "2026-12-11",
+      "journal_title": "Foreign Affairs",
+      "title": "What’s Really Wrong With Europe’s Economy"
     }
   },
   "initialized_at": "2026-05-30T04:05:03.906685+00:00",
-  "last_run": "2026-12-10T14:04:35.212913+00:00"
+  "last_run": "2026-12-11T14:35:13.301926+00:00"
 }
