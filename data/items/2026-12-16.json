@@ -3,104 +3,54 @@
   "baseline_initialized": false,
   "new_items": [
     {
-      "id": "e052c4f5b8e007e5eb78fb2a",
-      "journal_id": 9,
-      "journal_title": "Policy Sciences",
-      "title": "Algorithmic delegation and policy capacity: governance mechanisms under conditions of uncertainty",
-      "url": "https://link.springer.com/article/10.1007/s11077-026-09642-8",
+      "id": "dbe4ca9db1d6e3404d62a6fa",
+      "journal_id": 103,
+      "journal_title": "Foreign Affairs",
+      "title": "Only AI Can Govern AI",
+      "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
+      "published": "Wed, 16 Dec 2026 04:00:00 -0500",
+      "summary": "Why existing tech regulations fall short.",
+      "source": "feed"
+    },
+    {
+      "id": "8224e0be83cd6b24913f6d19",
+      "journal_id": 103,
+      "journal_title": "Foreign Affairs",
+      "title": "India After America",
+      "url": "https://www.foreignaffairs.com/india/india-after-america-rao",
+      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "summary": "Can New Delhi carve Its own path to power?",
+      "source": "feed"
+    },
+    {
+      "id": "62f4a08053e46c02c767d47d",
+      "journal_id": 120,
+      "journal_title": "Comparative European Politics",
+      "title": "Proximate racialisation: appropriating maranza as an internal other in Italian right-wing populism",
+      "url": "https://link.springer.com/article/10.1057/s41295-026-00522-2",
       "published": "",
       "summary": "",
       "source": "homepage"
     },
     {
-      "id": "152bdc94ad99d9bde901b0cc",
-      "journal_id": 77,
-      "journal_title": "Political Behavior",
-      "title": "Americans’ Perceptions of Constitutional Rights",
-      "url": "https://link.springer.com/article/10.1007/s11109-026-10230-y",
+      "id": "0788147a2cb51f869a4b0cc5",
+      "journal_id": 120,
+      "journal_title": "Comparative European Politics",
+      "title": "Fasci-colonialism and European peripheries: Golden Dawn, Law and Justice Par​ty (PiS), and the Ra​cial Politics of Illiberalism",
+      "url": "https://link.springer.com/article/10.1057/s41295-026-00517-z",
       "published": "",
       "summary": "",
       "source": "homepage"
     },
     {
-      "id": "234e7b63c8aea9e0a2091b39",
-      "journal_id": 77,
-      "journal_title": "Political Behavior",
-      "title": "Limits of an Open Mind: Intellectual Humility’s Role in Motivated Reasoning",
-      "url": "https://link.springer.com/article/10.1007/s11109-026-10235-7",
+      "id": "e4ba6d6511eefae5d40bcbbf",
+      "journal_id": 120,
+      "journal_title": "Comparative European Politics",
+      "title": "Diversity of dependency and illiberalism in Europe´s peripheries",
+      "url": "https://link.springer.com/article/10.1057/s41295-026-00514-2",
       "published": "",
       "summary": "",
       "source": "homepage"
-    },
-    {
-      "id": "504ed4c703eea4b6cddd841f",
-      "journal_id": 77,
-      "journal_title": "Political Behavior",
-      "title": "Why Do Politicians Learn From Nearby Governments? Micro-Level Evidence From Three Advanced Democracies",
-      "url": "https://link.springer.com/article/10.1007/s11109-026-10231-x",
-      "published": "",
-      "summary": "",
-      "source": "homepage"
-    },
-    {
-      "id": "5d1fdd35e11d33b93e94dfab",
-      "journal_id": 77,
-      "journal_title": "Political Behavior",
-      "title": "May It Please the People: Policy Responsiveness and Feedback in Prosecutorial Elections",
-      "url": "https://link.springer.com/article/10.1007/s11109-026-10234-8",
-      "published": "",
-      "summary": "",
-      "source": "homepage"
-    },
-    {
-      "id": "beec985b445184e9a8fb1ebe",
-      "journal_id": 103,
-      "journal_title": "Foreign Affairs",
-      "title": "China’s New World Order",
-      "url": "https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "summary": "Policymakers around the world have spent the past decade wondering what a future Pax Sinica might look like, should the Pax Americana that has defined the postwar world order continue to fragment. More recently, this thinking has taken on a greater sense of urgency. China has come to see the United States as weakening and terminally divided about its future role in the world. During the second term of U.S. President Donald Trump, Beijing has also seen opportunity in the deep fractures that have emerged with long-standing U.S. military allies and strategic partners across Asia and Europe. Meanwhile, Beijing has crafted a reliable constituency for itself among developing countries and the multilateral institutions they value—where the United States, diplomatically and economically, is seen as missing in action. China therefore believes that now is the time to push harder than ever to bring about a new world order much more accommodating of Chinese national interests and values.",
-      "source": "feed"
-    },
-    {
-      "id": "e43f92f90180e36dcc90c396",
-      "journal_id": 103,
-      "journal_title": "Foreign Affairs",
-      "title": "After Populist Economics",
-      "url": "https://www.foreignaffairs.com/united-states/after-populist-economics-clausing",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "summary": "The case for a new consensus.",
-      "source": "feed"
-    },
-    {
-      "id": "1e6ddf2074aedfd4d7ad854f",
-      "journal_id": 103,
-      "journal_title": "Foreign Affairs",
-      "title": "The World Is Re-Risking",
-      "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "summary": "America, China, and the new interdependence.",
-      "source": "feed"
-    },
-    {
-      "id": "05e253df1710115f0a1d6d8c",
-      "journal_id": 103,
-      "journal_title": "Foreign Affairs",
-      "title": "The End of Lebanon",
-      "url": "https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "summary": "Iran, Israel, and the assault on sovereignty.",
-      "source": "feed"
-    },
-    {
-      "id": "2d9d4ef7640d3a1fb5a536b8",
-      "journal_id": 103,
-      "journal_title": "Foreign Affairs",
-      "title": "“Thinking Through the China Problem”",
-      "url": "https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem",
-      "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "summary": "Fifty years ago, the U.S.-Chinese relationship was at a turning point. As debate raged in Washington over whether to normalize relations with Beijing, the China scholar Richard Solomon, who helped pave the way for the initial opening while on the National Security Council under Henry Kissinger, outlined the risks and benefits of moving forward.",
-      "source": "feed"
     }
   ],
   "diagnostics": [
