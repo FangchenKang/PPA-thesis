@@ -2349,8 +2349,23 @@
       "first_seen": "2026-12-23",
       "journal_title": "Foreign Affairs",
       "title": "What If Europe Abandons Ukraine?"
+    },
+    "1ea2b55ec76ebee6e109fdff": {
+      "first_seen": "2026-12-24",
+      "journal_title": "Review of International Organizations",
+      "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation"
+    },
+    "e6c9c0cb0f5ad1a875f31869": {
+      "first_seen": "2026-12-24",
+      "journal_title": "Foreign Affairs",
+      "title": "How Iran Made America Pay"
+    },
+    "56a451d1efd1e503dc66a0b3": {
+      "first_seen": "2026-12-24",
+      "journal_title": "Foreign Affairs",
+      "title": "The Myth of Chinese Tech Imperialism"
     }
   },
   "initialized_at": "2026-05-30T04:05:03.906685+00:00",
-  "last_run": "2026-12-23T05:40:30.418349+00:00"
+  "last_run": "2026-12-24T05:44:46.984070+00:00"
 }
