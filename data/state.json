@@ -2409,8 +2409,13 @@
       "first_seen": "2026-12-31",
       "journal_title": "Foreign Affairs",
       "title": "The AI Accidents Waiting to Happen"
+    },
+    "f7e777ef26cf277348ff19f9": {
+      "first_seen": "2027-01-01",
+      "journal_title": "Foreign Affairs",
+      "title": "Imagining Other Russias"
     }
   },
   "initialized_at": "2026-05-30T04:05:03.906685+00:00",
-  "last_run": "2026-12-31T05:54:32.619684+00:00"
+  "last_run": "2027-01-01T06:13:41.231008+00:00"
 }
